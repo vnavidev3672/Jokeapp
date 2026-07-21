@@ -1,0 +1,37 @@
+/* ===== DEVELOPER BUTTON ===== */
+
+button {
+  cursor: pointer;
+  padding: 10px 28px;
+  color: #e6edf3;
+  background: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: 'JetBrains Mono', 'Inter', monospace;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+  position: relative;
+  z-index: 1;
+}
+
+button::before {
+  content: '$ ';
+  color: #3fb950;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+button:hover {
+  background: #2d333b;
+  border-color: #3fb950;
+  box-shadow: 0 0 0 3px rgba(63, 185, 80, 0.12), 0 2px 8px rgba(0, 0, 0, 0.4);
+  transform: translateY(-1px);
+}
+
+button:active {
+  background: #161b22;
+  transform: translateY(0px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
